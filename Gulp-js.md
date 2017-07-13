@@ -9,8 +9,8 @@ Utilisez les options -g pour installer Gulp globalement sur votre machine.
 * npm init (_installera le fichier json pour vérifier les taches_)
 * npm install --save-dev gulp-minify-css (génère gulpfile.js)
 * Dans ce fichier nous allons saisir le script suivant qui servira de tache.
-
-<pre>// inclure l'extension
+```js
+// inclure l'extension
 var gulp = require('gulp')
 , minifyCss = require("gulp-minify-css");
  
@@ -20,5 +20,9 @@ gulp.task('minify-css', function () {
     .pipe(minifyCss())
     .pipe(gulp.dest('path/to/destination'));//dossier de destination
 });
+```
+Dans le terminal faire un Run :<br>
+<pre>
+gulp minify-js
 </pre>
 Référence blog : https://julienrenaux.fr/2014/05/25/introduction-to-gulp-js-with-practical-examples/
