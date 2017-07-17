@@ -23,6 +23,6 @@ gulp.task('minify-css', function () {
 ```
 Dans le terminal faire un Run :<br>
 <pre>
-gulp minify-js
+gulp minify-css
 </pre>
 Référence blog : https://julienrenaux.fr/2014/05/25/introduction-to-gulp-js-with-practical-examples/
